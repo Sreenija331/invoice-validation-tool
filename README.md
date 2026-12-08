@@ -128,11 +128,11 @@ I tested the application using the following five scenarios:
  Test Case                 Test Scenario                                                  Expected Result 
 
  1                     Upload a valid invoice – ABC Supplies, INV-1001                     SAFE 
- 2                     Upload the same invoice again                                     DUPLICATE 
- 3                     Upload an invoice with mismatched subtotal, tax and total        NEEDS_REVIEW
- 4                     Upload an invoice with vendor name variations                      DUPLICATE       
+    2                     Upload the same invoice again                                     DUPLICATE 
+    3                     Upload an invoice with mismatched subtotal, tax and total        NEEDS_REVIEW
+    4                     Upload an invoice with vendor name variations                      DUPLICATE       
                            (lowercase and punctuation)
- 5                     Upload an invoice with missing quantity                           NEEDS_REVIEW 
+    5                     Upload an invoice with missing quantity                           NEEDS_REVIEW 
 
 ### How I verified
 
